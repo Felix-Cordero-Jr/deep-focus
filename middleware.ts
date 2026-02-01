@@ -1,0 +1,19 @@
+/**
+ * =========================================================
+ * middleware.ts (optional)
+ * - Currently does nothing (pass-through).
+ * - You can enable route guards later by importing supabaseMiddleware.
+ * =========================================================
+ */
+import type { NextRequest } from "next/server";
+import { NextResponse } from "next/server";
+
+export function middleware(_req: NextRequest) {
+  return NextResponse.next();
+}
+
+export const config = {
+  matcher: [
+    "/((?!_next/static|_next/image|favicon.ico).*)",
+  ],
+};
